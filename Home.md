@@ -50,6 +50,9 @@ Other than port forwarding, if needed (see below), that's all you need to do. Th
 
 If you wish to run multiple servers, copy this wrapper directory and its contents, then in the copy edit the `userVariables.env` as needed and execute the `run-miscreated-server.sh` script in that cloned directory.
 
+### WARNING!
+Running the `run-miscreated-server.sh` or `run-miscreated-server-from-dockerhub.sh` will result in the container being destroyed. All of the files stored *outside* of the container will be fine, but any files created inside the container's filesystem will be zapped. Essentially, this means you won't lose your damage logs, chat logs, and database, but files existing only in the container such as server.log files, and files created by/for mods, will be lost.
+
 ## Port forwarding and Firewalls
 If your Docker server does not have a public IP address then you will need to forward the required ports from your router to your Docker server's internal network IP address. Up to five ports may be forwarded, but only the first four ports are required. Using the default base port (`sv_port`) number of `64090`, you will need to forward the following ports and make sure you don't have firewalls blocking external traffic to the ports:
 | Protocol | Port | Optional |
