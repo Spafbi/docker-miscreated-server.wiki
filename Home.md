@@ -1,7 +1,7 @@
 # Docker Miscreated Server
 This is the initial release of the Docker containerized Miscreated server. This release is in no way polished, and rapid changes to it will likely occur in the future. This is essentially a set of wrappers for Nuxy's excellent [docker-steamcmd-wine](https://github.com/nuxy/docker-steamcmd-wine) project of which this *Miscreated-centric* version is a fork; I will try to keep this repository in sync with Nuxy's project.
 
-This wrapper allows the running of a Miscreated server in a Docker container. The main differences from using the parent project is that the user doesn't need to be completely familiar with Docker, and the most important files and directories from the Miscreated server installation, such as most logs, the database, and database backups, will all be stored outside of the container for ease of backup and review. The exception to this is `server.log` files which will still reside within the container itself.
+This wrapper allows the running of a Miscreated server in a Docker container. The main differences from using the parent project is that the user doesn't need to be completely familiar with Docker, and the most important files and directories from the Miscreated server installation, such as most logs, the database, and database backups, will all be stored outside of the container for ease of backup and review. The exception to this are `server.log` files which change name with restarts of the server, and as such which will continue to reside within the container itself.
 
 ## Requirements
 * Docker running on a Linux server
