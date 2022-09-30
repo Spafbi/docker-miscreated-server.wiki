@@ -38,7 +38,7 @@ whitelisted=0
 * `whitelisted` enables or disables server whitelisting. A value of `0` will disable whitelisting (default), and a value of `1` will enable whitelisting.
 
 ## How to run a server
-Make sure the requirements listed above have been met. Download a zip of this repository and extract it to a local directory, then:
+Make sure the requirements listed above have been met. [Download an archive of this repository](https://github.com/Spafbi/docker-miscreated-server/archive/refs/tags/v1.0.0.tar.gz) and extract it to a local directory, then:
 1. Execute the `build-miscreated-image.sh` script. This will build the Miscreated server Docker image. You only need to run this once regardless of how many servers you wish to run. This script should be run whenever there are any Miscreated server updates published by Entrada.
 2. Edit the `userVariables.env` file to reflect the values you wish to have for your server. If you're only running a single server, I suggest you only edit the `sv_servername` variable. Refer to the variable definitions above as needed.
 3. Execute the `run-miscreated-server.sh` script.
