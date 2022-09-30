@@ -44,7 +44,7 @@ Make sure the requirements listed above have been met. [Download an archive of t
 
 1. Edit the `userVariables.env` file to reflect the values you wish to have for your server. If you're only running a single server, I suggest you only edit the `sv_servername` variable. Refer to the variable definitions above as needed.
 
-1. Execute the `run-miscreated-server.sh` script if you built the image in step 1. Execute `run-miscreated-server-from-dockerhub.sh` if you instead choose to not build your own image.
+1. Execute the `run-miscreated-server.sh` script if you built the image in step 1. Alternatively, execute `run-miscreated-server-from-dockerhub.sh` if you instead choose to not build your own image.
 
 Other than port forwarding, if needed (see below), that's all you need to do. The Miscreated server should continuously run, restarting normally, even in the event of a restart of the host system. You may also wish to edit your `hosting.cfg` file to configure `sv_motd` and `sv_url`, configure non-default settings, or to add mods. On the initial run of the wrapper, a randomized password will be configured for RCON; you can find and/or change this password in the `hosting.cfg` file. Log verbosity will also be set to `0` by default. Other than that, the server will run with completely default settings. If you change any settings in `hosting.cfg`, for changes to take effect you will need to restart the Docker container by executing `docker restart <container_name>`; e.g. `docker restart miscreated_server`.
 
